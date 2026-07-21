@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Land Intelligence — AI-Powered Property Discovery</title>
+  <meta name="description"
+    content="Discover, analyze, and evaluate land properties with AI. Interactive maps, market intelligence, and nearby insights for Ganapathy, Coimbatore." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Syne:wght@400..800&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- 3D Canvas (landing only) -->
+  <!-- 3D Canvas preserved for future use -->
+  <canvas id="three-canvas" style="display:none"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#/" class="nav-logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </span>LÄND
+      </a>
+<div class="nav-links">
+          <a href="#/" class="nav-link active">Home</a>
+          <a href="#/dashboard" class="nav-link">Dashboard</a>
+          <a href="#/favorites" class="nav-link" id="navFavorites">
+            Saved
+            <span class="nav-badge" id="navFavBadge"></span>
+          </a>
+          <a href="#/admin" class="nav-link">Admin</a>
+        </div>
+      <a href="#/dashboard" class="nav-cta">Explore Map</a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#/" class="mobile-link">Home</a>
+      <a href="#/dashboard" class="mobile-link">Dashboard</a>
+      <a href="#/favorites" class="mobile-link">Saved</a>
+      <a href="#/admin" class="mobile-link">Admin</a>
+      <a href="#/dashboard" class="mobile-cta">Explore Map</a>
+    </div>
+  </nav>
+
+  <!-- App Root -->
+  <div id="app-wrapper">
+    <div id="app"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
