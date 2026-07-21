@@ -21,6 +21,44 @@ Land Intelligence is an AI-powered land discovery and property intelligence plat
 
 ---
 
+## AI Development Workflow
+
+This project was developed with assistance from OpenAI's Codex and GPT-5.6 throughout the entire software development lifecycle.
+
+---
+
+### Codex
+
+Codex was used as the primary AI coding partner to:
+
+- Scaffold the project structure
+- Generate frontend and backend components
+- Implement interactive map functionality
+- Build property discovery and dashboard features
+- Develop reusable UI components
+- Implement AI-powered property analysis workflows
+- Refactor and optimize code
+- Debug issues and improve code quality
+- Accelerate feature development during the 4-day hackathon
+
+---
+
+### GPT-5.6
+
+GPT-5.6 was used to support product design and engineering decisions by helping with:
+
+- Product ideation and feature planning
+- User experience and workflow design
+- AI feature design and prompt engineering
+- Application architecture discussions
+- README and project documentation
+- Demo preparation and presentation content
+- Testing strategies and project refinement
+
+Together, Codex and GPT-5.6 significantly accelerated development, enabling the delivery of a polished, working MVP within the Build Week timeline while maintaining clean architecture and production-quality code.
+
+---
+
 ## Built With
 
 ### Frontend
